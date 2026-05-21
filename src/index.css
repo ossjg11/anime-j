@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Cairo', sans-serif;
+    --font-body: 'Tajawal', sans-serif;
+
+    --background: 250 20% 6%;
+    --foreground: 250 10% 95%;
+    --card: 250 20% 10%;
+    --card-foreground: 250 10% 95%;
+    --popover: 250 20% 10%;
+    --popover-foreground: 250 10% 95%;
+    --primary: 270 80% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 250 20% 15%;
+    --secondary-foreground: 250 10% 90%;
+    --muted: 250 15% 14%;
+    --muted-foreground: 250 10% 55%;
+    --accent: 330 80% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 250 15% 18%;
+    --input: 250 15% 18%;
+    --ring: 270 80% 65%;
+    --chart-1: 270 80% 65%;
+    --chart-2: 330 80% 60%;
+    --chart-3: 200 80% 60%;
+    --chart-4: 45 80% 60%;
+    --chart-5: 150 60% 50%;
+    --radius: 0.75rem;
+    --sidebar-background: 250 20% 8%;
+    --sidebar-foreground: 250 10% 90%;
+    --sidebar-primary: 270 80% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 250 20% 15%;
+    --sidebar-accent-foreground: 250 10% 90%;
+    --sidebar-border: 250 15% 18%;
+    --sidebar-ring: 270 80% 65%;
+  }
+
+  .dark {
+    --background: 250 20% 6%;
+    --foreground: 250 10% 95%;
+    --card: 250 20% 10%;
+    --card-foreground: 250 10% 95%;
+    --popover: 250 20% 10%;
+    --popover-foreground: 250 10% 95%;
+    --primary: 270 80% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 250 20% 15%;
+    --secondary-foreground: 250 10% 90%;
+    --muted: 250 15% 14%;
+    --muted-foreground: 250 10% 55%;
+    --accent: 330 80% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 250 15% 18%;
+    --input: 250 15% 18%;
+    --ring: 270 80% 65%;
+    --chart-1: 270 80% 65%;
+    --chart-2: 330 80% 60%;
+    --chart-3: 200 80% 60%;
+    --chart-4: 45 80% 60%;
+    --chart-5: 150 60% 50%;
+    --sidebar-background: 250 20% 8%;
+    --sidebar-foreground: 250 10% 90%;
+    --sidebar-primary: 270 80% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 250 20% 15%;
+    --sidebar-accent-foreground: 250 10% 90%;
+    --sidebar-border: 250 15% 18%;
+    --sidebar-ring: 270 80% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.01em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: 0.02em;
+  }
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(250 20% 8%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(250 15% 25%);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(270 80% 65%);
+}

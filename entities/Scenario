@@ -1,0 +1,54 @@
+{
+  "name": "Scenario",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0633\u064a\u0646\u0627\u0631\u064a\u0648"
+    },
+    "anime_name": {
+      "type": "string",
+      "description": "\u0627\u0633\u0645 \u0627\u0644\u0623\u0646\u0645\u064a"
+    },
+    "scenario_type": {
+      "type": "string",
+      "enum": [
+        "new",
+        "existing"
+      ],
+      "description": "\u0646\u0648\u0639 \u0627\u0644\u0633\u064a\u0646\u0627\u0631\u064a\u0648 - \u062c\u062f\u064a\u062f \u0623\u0648 \u062a\u0639\u062f\u064a\u0644"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "live"
+      ],
+      "description": "\u0648\u0636\u0639 \u0627\u0644\u0633\u064a\u0646\u0627\u0631\u064a\u0648 - \u0639\u0627\u062f\u064a \u0623\u0648 \u062d\u064a"
+    },
+    "character_name": {
+      "type": "string",
+      "description": "\u0627\u0633\u0645 \u0627\u0644\u0634\u062e\u0635\u064a\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629"
+    },
+    "genre": {
+      "type": "string",
+      "description": "\u062a\u0635\u0646\u064a\u0641 \u0627\u0644\u0623\u0646\u0645\u064a"
+    },
+    "conversation_id": {
+      "type": "string",
+      "description": "\u0645\u0639\u0631\u0641 \u0627\u0644\u0645\u062d\u0627\u062f\u062b\u0629 \u0627\u0644\u0645\u0631\u062a\u0628\u0637\u0629"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "completed",
+        "paused"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}
